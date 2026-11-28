@@ -4,7 +4,7 @@
  <title>JiYu Zhang</title>
  <link href="http://localhost:4000/atom.xml" rel="self"/>
  <link href="http://localhost:4000/"/>
- <updated>2026-11-23T16:06:05+08:00</updated>
+ <updated>2026-11-29T00:07:42+08:00</updated>
  <id>http://localhost:4000</id>
  <author>
    <name>Mark Otto</name>
@@ -13,85 +13,35 @@
 
  
  <entry>
-   <title>Things you can find in Milan</title>
-   <link href="http://localhost:4000/typerwriter/"/>
-   <updated>2023-02-22T00:00:00+08:00</updated>
-   <id>http://localhost:4000/typewriter</id>
-   <content type="html">&lt;p&gt;Turing-endorsed typewriters.&lt;/p&gt;
+   <title>Reflection</title>
+   <link href="http://localhost:4000/2026/11/24/reflection/"/>
+   <updated>2026-11-24T00:00:00+08:00</updated>
+   <id>http://localhost:4000/2026/11/24/reflection</id>
+   <content type="html">&lt;p&gt;-–&lt;/p&gt;
 
-&lt;!--more--&gt;
+&lt;p&gt;layout: post&lt;/p&gt;
 
-&lt;p&gt;&lt;img src=&quot;/assets/typewriter.jpeg&quot; alt=&quot;&quot; width=&quot;350&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;permalink: /20261124reflection/&lt;/p&gt;
 
-&lt;p&gt;I wondered if the store owner just thinks it’s cool to relate typewriters to Turing machines. However, in &lt;a href=&quot;https://en.wikipedia.org/wiki/Turing_machine&quot;&gt;Wikipedia&lt;/a&gt; it writes:&lt;/p&gt;
+&lt;p&gt;title: Some thoughts&lt;/p&gt;
 
-&lt;p&gt;“… Turing had a lifelong interest in machines: “Alan had dreamt of inventing typewriters as a boy; [his mother] Mrs. Turing had a typewriter; and he could well have begun by asking himself what was meant by calling a typewriter ‘mechanical’” (Hodges p. 96). While at Princeton pursuing his PhD, Turing built a Boolean-logic multiplier …”&lt;/p&gt;
+&lt;p&gt;tags:&lt;/p&gt;
 
-&lt;p&gt;Maybe Turing did had some inspiration from typewriters.&lt;/p&gt;
+&lt;p&gt;-–&lt;/p&gt;
 
-</content>
- </entry>
- 
- <entry>
-   <title>Moving to Milan</title>
-   <link href="http://localhost:4000/milan/"/>
-   <updated>2022-09-16T00:00:00+08:00</updated>
-   <id>http://localhost:4000/milan</id>
-   <content type="html">&lt;p&gt;I finally settled(?) in Milan.&lt;/p&gt;
+&lt;p&gt;I am writing some thoughts as a reflection for myself about AI mathematics and beyond.&lt;/p&gt;
 
-&lt;!--more--&gt;
+&lt;p&gt;Human and AI are different in their computational limitations. AI has more memory and and is better at mechanically tracking calculations while humans do have limitations on that. Consider the task of verifying a mathematical proof. First we should make it clear that proof = computation. A proof could be in the form of a long sequence of  calculations and it can be hard to track the steps and do the verification.  We human tend to simplify the complication raised from the computation, by identifying symmetric mathematical structures, by abstracting and isolating  lemmas, so that the proof can be made simpler, cleaner and and usually more intuitive, and in this process we claim to have better understanding of the structure. Similarly, when we are solving a complex problem for which the computation is far less tractable in current techniques, we would often need to set intermediate goals, invent new notions/theories &lt;sup id=&quot;fnref:1&quot; role=&quot;doc-noteref&quot;&gt;&lt;a href=&quot;#fn:1&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot;&gt;1&lt;/a&gt;&lt;/sup&gt;, and as we gain more insight and get better understanding along the way, we would produce cleaner, shorter proofs. AI does not seem to have this limitations. For example, if a calculation needs to be expanded to a huge number of terms even though many of them cancelled each other eventually, AI would just do the calculation, and human would try to find symmetric structure within the terms and simplify the calculation.&lt;/p&gt;
 
-&lt;p&gt;(?) (I still haven’t received my permit of stay, and a lot of more things are in process, but in Italy it takes time.)&lt;/p&gt;
+&lt;p&gt;Even within human, people differ in their calculation abilities. Some people are better at mental math, or are better at tracking complicated calculations. Other people need to put a lot of effort in simplifying the calculations, understanding what it is doing before move to the next stage.&lt;/p&gt;
 
-&lt;p&gt;On September 1st, after one week’s struggling, the local goverment of Chengdu eventually decided a lockdown. The announcement went out at around 12pm requiring that all the communities in the city should forbid people from going in/out, starting at 6pm. Except that each family can have a representative who tested negative, to buy groceries once a day. Despite the suddeness of the announcement, luckily, my flight to Tianjin took off at 4pm. (Of course, with my negative covid-test result valid within 24 hours)&lt;/p&gt;
-
-&lt;p&gt;I did not have time to think about missing my family. With a bit more luck, after one night of anxiety I made it on my flight from Tianjin to Milan, and landed in Malpensa Airport in the local evening - this is the first time I set my foot in the Europe.&lt;/p&gt;
-
-&lt;p&gt;&lt;br /&gt;&lt;/p&gt;
-
-&lt;p&gt;The people I’ve met so far are nice. On my day of arrival my landlord, who was an elegant lady, had been patiently waiting for my moving in at around midnight. The rooms are furnished with delicated details. Those fashion books on the shelves seem to suggest how a noticeable fraction of people in Milan are enthusiastic about dressing in good styles.&lt;/p&gt;
-
-&lt;p&gt;The faculty and my fellow students are friendly, and quite into going to `aperitivo’ – I’ve drunk too much than I would have in China in the past two weeks, but so far I haven’t turned down those warm invitations.&lt;/p&gt;
-
-&lt;table&gt;
-  &lt;tbody&gt;
-    &lt;tr&gt;
-      &lt;td&gt;&lt;img src=&quot;/assets/fashionbooks.jpeg&quot; alt=&quot;&quot; width=&quot;350&quot; /&gt;&lt;/td&gt;
-      &lt;td&gt;&lt;img src=&quot;/assets/womaninbook.jpeg&quot; alt=&quot;&quot; width=&quot;350&quot; /&gt;&lt;/td&gt;
-    &lt;/tr&gt;
-  &lt;/tbody&gt;
-&lt;/table&gt;
-
-&lt;p&gt;(Magazines with thousands of recommended shop addresses in it)&lt;/p&gt;
-
-&lt;p&gt;&lt;br /&gt;&lt;/p&gt;
-
-&lt;p&gt;The coffee here is so affordable, on a vendor machine it is 0.40 euro to have an Espresso. In a store probably a little more but still less than 2 euros (Starbucks? here I rarely heard about it).  Last week I had my first Italian pizza, and it easily outranked all the pizzas I had before.&lt;/p&gt;
-
-&lt;p&gt;What about gelatos? Yesterday my fellow students kindly invited me to have a gelato, my reaction was: sorry, I’m not prepared. I’ll have one when I am in that mood. So let’s save it for a moment.  [update: my fellow student told me later: in Italy, you should always be in that mood!]&lt;/p&gt;
-
-&lt;p&gt;&lt;br /&gt;&lt;/p&gt;
-
-&lt;p&gt;I start to pick some new habits. The thieves here seem to be active and people will remind you to put your backpack in front when you are taking public tranportation. I am also thinking about having a new wallet to store the coins.&lt;/p&gt;
-
-&lt;p&gt;The mosquitoes are still bothering me as they are in China (I hate mosquitoes as much as they love me), but, fine, since I finally can have some people to talk with in person, about TCS.&lt;/p&gt;
-
-&lt;p&gt;Negative experience? Yes. But let’s save it for next time.&lt;/p&gt;
-
-&lt;p&gt;Ciao!&lt;/p&gt;
-
-&lt;table&gt;
-  &lt;tbody&gt;
-    &lt;tr&gt;
-      &lt;td&gt;&lt;img src=&quot;/assets/paperchair.jpeg&quot; alt=&quot;&quot; width=&quot;350&quot; /&gt;&lt;/td&gt;
-      &lt;td&gt;&lt;img src=&quot;/assets/naviglidusk.jpeg&quot; alt=&quot;&quot; width=&quot;350&quot; /&gt;&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;A chair made of paperboard in my room&lt;/td&gt;
-      &lt;td&gt;Navigli at dusk&lt;/td&gt;
-    &lt;/tr&gt;
-  &lt;/tbody&gt;
-&lt;/table&gt;
+&lt;div class=&quot;footnotes&quot; role=&quot;doc-endnotes&quot;&gt;
+  &lt;ol&gt;
+    &lt;li id=&quot;fn:1&quot; role=&quot;doc-endnote&quot;&gt;
+      &lt;p&gt;one way is to start with &lt;em&gt;reductions&lt;/em&gt;, so that we can transform the problems into familiar instances in the hope that known techniques are useful. However, as is known to all, reductions do not always make life easier. ) &lt;a href=&quot;#fnref:1&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
+    &lt;/li&gt;
+  &lt;/ol&gt;
+&lt;/div&gt;
 </content>
  </entry>
  

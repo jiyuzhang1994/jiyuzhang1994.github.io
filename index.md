@@ -4,7 +4,7 @@ title: Home
 ---
 
 
-![photo](/assets/photo4.jpg){: width="350" }{: style="float: right; margin-left: 5em;"}
+![photo](/assets/58acbfd34eb04d3d4b1bebc0badb2399.jpg){: width="350" }{: style="float: right; margin-left: 5em;"}
 
 
 Hi! I am a PhD student in the Stat&CS program at Bocconi University. I was advised by [Luca Trevisan](https://lucatrevisan.github.io/) until mid of 2024. Lately I have been co-advised by [Salil Vadhan](https://salil.seas.harvard.edu/) and [Alon Rosen](https://www.alonrosen.net/).
