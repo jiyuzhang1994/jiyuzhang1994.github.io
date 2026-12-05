@@ -6,7 +6,7 @@ title: research
 
 ---  
 
-Since November 2026, I maintain a page for sharing AI-generated proofs, see [here](https://jiyuzhang1994.github.io/aiproofs/)
+I maintain a page for sharing AI-generated proofs, see [here](https://jiyuzhang1994.github.io/aiproofs/)
 
 I believe the goal of mathematical research is to advance *human* understanding of mathematical structures and to produce *human*-understandable explanation (or proof) of them. 
 
