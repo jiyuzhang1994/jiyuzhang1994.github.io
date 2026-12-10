@@ -8,7 +8,7 @@ title: research
 
 I maintain a page for sharing AI-generated proofs, see [here](https://jiyuzhang1994.github.io/aiproofs/)
 
-I believe one of the goals of mathematical research is to advance *human* understanding of mathematical structures and to produce *human*-understandable explanation (or proof) of them. As part of it, we invent new concepts and build new theories to provide languages we needed for understanding them.
+I believe one of the goals of mathematical research is to advance *human* understanding of mathematical structures and to produce *human*-understandable explanation (or proof) of them. As part of it, we invent new concepts and build new theories to provide languages we needed for understanding them. Similarly, we need to develop the languages to understand algorithmic process (computation) in the era of AI.
 
 ---
 

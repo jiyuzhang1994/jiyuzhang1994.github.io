@@ -18,3 +18,7 @@ Human and AI are different in their computational limitations. AI has more memor
 
 Even within human, people differ in their calculation abilities. Some people are better at mental math, or are better at tracking complicated calculations. Other people need to put a lot of effort in simplifying the calculations, understanding what it is doing before move to the next stage.
 
+---
+
+Proofs are computations. Clearly, computers has excelled in computations for many reasons. For exam they can track calculations more accurately, and is less constrained by memories as human do.
+
